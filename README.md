@@ -36,12 +36,24 @@ Google Maps, klik kanan → salin koordinat). Nilai ini yang dikirim sebagai
 ## Jalan
 
 ```bash
-./absen.sh         # untuk shortcut: jendela tetap terbuka sampai Enter
-make run           # sama, tanpa jeda di akhir
+./absen.sh         # Linux/Mint, untuk shortcut: jendela tetap terbuka sampai Enter
+make run           # Linux/Mint, sama tanpa jeda di akhir
+absen.bat          # Windows, untuk shortcut: jendela tetap terbuka sampai Enter
 ```
 
 Shortcut Linux Mint: klik kanan desktop → *Create a new launcher here*, Command
 `/path/ke/absen/absen.sh`, centang *Launch in Terminal*.
+
+Windows:
+
+1. Pasang Node.js 22.9+ dari <https://nodejs.org> (pilih LTS), lalu cek di cmd: `node -v`.
+2. Clone repo atau unduh ZIP dan ekstrak, lalu buka foldernya.
+3. Salin `.env.example` menjadi `.env`, isi username, password, latitude, longitude.
+4. Klik dua kali `absen.bat`.
+
+Shortcut Windows: klik kanan `absen.bat` → *Show more options* → *Send to* → *Desktop
+(create shortcut)*. Atau klik kanan desktop → *New* → *Shortcut*, lalu pilih `absen.bat`.
+Klik kanan shortcut → *Pin to Start* kalau mau sekali klik dari Start.
 
 Sekali jalan: satu cek sesi, satu ambil riwayat, satu POST presensi (hanya jika belum
 absen), lalu logout setelah POST berhasil. Tidak ada retry/loop. Diklik dua kali pun aman:
